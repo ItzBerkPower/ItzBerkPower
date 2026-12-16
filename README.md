@@ -1,7 +1,6 @@
 ### Hi there 👋
 
 - 🔭 I’m working on expanding my open source work and side projects
-- 🌱 I’m currently taking CS50, so I am learning C
 - 💬 Ask me about projects, collaboration, or even help (Maybe) 🙂
 - ❄️ Most of my projects are just to help me learn, so they mostly aren't completed 
 - 📫 How to reach me | <a href="https://emoji.gg/emoji/1433-discord"><img src="https://cdn3.emoji.gg/emojis/1433-discord.png" width="15px" height="15px" alt="Discord"></a> :[@chiefwace](https://discord.com/channels/@me)
