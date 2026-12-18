@@ -1,7 +1,5 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E1830,50:26407A,100:14213D&height=200&section=header&text=Berkay%20Topal&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Medicine%20%C2%B7%20Code%20%C2%B7%20Teaching&descAlignY=58&descSize=18&descColor=F28E3C&animation=fadeIn" alt="Berkay Topal" width="100%" />
-</p>
  
 <!-- Typing line -->
 <p align="center">
