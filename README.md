@@ -39,7 +39,7 @@ I'm a medical student at **Monash University** who grew up loving coding and com
       The website for my tutoring business. Glass design, an interactive maths question with a worked solution, and an animated text-message demo.
       <br /><br />
       <img src="https://img.shields.io/badge/HTML-14213D?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-14213D?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS" />
+      <img src="https://img.shields.io/badge/CSS-14213D?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" />
       <img src="https://img.shields.io/badge/JavaScript-14213D?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
     </td>
     <td width="50%" valign="top">
@@ -57,7 +57,7 @@ I'm a medical student at **Monash University** who grew up loving coding and com
   <img src="https://img.shields.io/badge/Python-14213D?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-14213D?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
   <img src="https://img.shields.io/badge/HTML-14213D?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-14213D?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS" />
+  <img src="https://img.shields.io/badge/CSS-14213D?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript-14213D?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
  
